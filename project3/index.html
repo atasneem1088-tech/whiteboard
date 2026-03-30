@@ -1,0 +1,22 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="toolbar">
+      <h2>Whiteboard</h2>
+        <label>Color: <input type="color" id="colorpicker" value="#000000"></label>
+        <label>Brush Size: <input type="range" id="brushsize"  value="5"  min="1"  max="20"></label>
+        <button onclick="clearCanvas()">Clear</button>
+    </div>
+   <canvas id="whiteboard" width="800" height="500"></canvas>
+
+   <script src="./script.js"></script>
+  </body>
+</html>
